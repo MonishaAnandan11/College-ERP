@@ -1,0 +1,168 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "registerNumber": "CS001",
+      "department": "Computer Science",
+      "year": "3rd Year"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "registerNumber": "CS002",
+      "department": "Computer Science",
+      "year": "3rd Year"
+    },
+    {
+      "id": 3,
+      "name": "Michael Johnson",
+      "registerNumber": "EE001",
+      "department": "Electrical Engineering",
+      "year": "2nd Year"
+    },
+    {
+      "id": 4,
+      "name": "Emily Davis",
+      "registerNumber": "EE002",
+      "department": "Electrical Engineering",
+      "year": "2nd Year"
+    },
+    {
+      "id": 5,
+      "name": "David Brown",
+      "registerNumber": "ME001",
+      "department": "Mechanical Engineering",
+      "year": "4th Year"
+    },
+    {
+      "id": 6,
+      "name": "Sarah Miller",
+      "registerNumber": "ME002",
+      "department": "Mechanical Engineering",
+      "year": "4th Year"
+    },
+    {
+      "id": 7,
+      "name": "James Wilson",
+      "registerNumber": "CV001",
+      "department": "Civil Engineering",
+      "year": "1st Year"
+    },
+    {
+      "id": 8,
+      "name": "Olivia Moore",
+      "registerNumber": "CV002",
+      "department": "Civil Engineering",
+      "year": "1st Year"
+    },
+    {
+      "id": 9,
+      "name": "Robert Taylor",
+      "registerNumber": "IT001",
+      "department": "Information Technology",
+      "year": "3rd Year"
+    },
+    {
+      "id": 10,
+      "name": "Sophia Anderson",
+      "registerNumber": "IT002",
+      "department": "Information Technology",
+      "year": "3rd Year"
+    },
+    {
+      "name": "Monisha",
+      "registerNumber": "CS003",
+      "department": "Computer Science",
+      "year": "2nd year",
+      "id": 11
+    }
+  ],
+  "faculty": [
+    {
+      "id": 1,
+      "name": "Dr. Smith",
+      "department": "Computer Science",
+      "subject": "Data Structures"
+    },
+    {
+      "id": 2,
+      "name": "Prof. Williams",
+      "department": "Computer Science",
+      "subject": "Algorithms"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Brown",
+      "department": "Electrical Engineering",
+      "subject": "Circuit Design"
+    },
+    {
+      "id": 4,
+      "name": "Prof. Davis",
+      "department": "Electrical Engineering",
+      "subject": "Power Systems"
+    },
+    {
+      "id": 5,
+      "name": "Dr. Miller",
+      "department": "Mechanical Engineering",
+      "subject": "Thermodynamics"
+    },
+    {
+      "id": 6,
+      "name": "Prof. Wilson",
+      "department": "Mechanical Engineering",
+      "subject": "Fluid Mechanics"
+    },
+    {
+      "id": 7,
+      "name": "Dr. Taylor",
+      "department": "Civil Engineering",
+      "subject": "Structural Analysis"
+    },
+    {
+      "id": 8,
+      "name": "Prof. Anderson",
+      "department": "Civil Engineering",
+      "subject": "Geotechnical Eng."
+    },
+    {
+      "id": 9,
+      "name": "Dr. Thomas",
+      "department": "Information Technology",
+      "subject": "Web Development"
+    },
+    {
+      "id": 10,
+      "name": "Prof. Jackson",
+      "department": "Information Technology",
+      "subject": "Database Systems"
+    }
+  ],
+  "attendance": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "studentName": "John Doe",
+      "status": "Present",
+      "date": "2023-11-01"
+    },
+    {
+      "studentId": 1,
+      "studentName": "John Doe",
+      "status": "Present",
+      "date": "2026-03-20",
+      "id": 2
+    }
+  ],
+  "results": [
+    {
+      "id": 1,
+      "studentName": "John Doe",
+      "subject": "Data Structures",
+      "marks": 85,
+      "grade": "A"
+    }
+  ]
+}
